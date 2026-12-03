@@ -1,28 +1,32 @@
-# 👋 Salut, moi c'est Chekib Jomni
+# 👋 Chekib Jomni
 
-**Développeur full-stack | Intégrateur ERP Sage X3 | Data & Automatisation**
+**Sage X3 × IA — skills, serveurs MCP et automatisation finance**
+*Sage X3 × AI — agent skills, MCP servers and finance automation*
+
+Contrôleur de gestion et développeur, je construis des outils qui permettent aux agents IA (Claude, OpenCode…) de comprendre et d'interroger **Sage X3** : connexion à la base, modèle de données, requêtes comptables et commerciales, rapprochement bancaire, reporting.
 
 ---
-
-### 🛠️ Tech Stack
-
-```
-Python  ·  Flask  ·  FastAPI  ·  React  ·  Next.js  ·  TypeScript
-SQL Server  ·  SQLite  ·  PostgreSQL  ·  ODBC  ·  Sage X3
-Docker  ·  Linux  ·  WSL  ·  Bash  ·  PowerShell
-```
 
 ### 📦 Projets
 
 | Projet | Description |
 |--------|-------------|
-| [**sage-x3-connector**](https://github.com/chekibjomni-design/sage-x3-connector) | Module Python pour connecter Sage X3 via ODBC. Support WSL, instances nommées, .env |
-| **LVC Tax Calculator** | Calculateur de taxes automatique avec extraction Sage X3 (privé) |
+| [**sage-x3-connector**](https://github.com/chekibjomni-design/sage-x3-connector) | Module Python ODBC pour Sage X3 (instance nommée, port, WSL2) + skill pour agents IA |
+| **sage-x3-skills** *(en préparation)* | Skills pour agents IA : modèle de données X3, requêtes SQL types, états financiers, rapprochement bancaire |
+| **sage-x3-mcp** *(en préparation)* | Serveur MCP en lecture seule pour interroger Sage X3 depuis un agent IA |
 
-### 📫 Contact
+### 🛠️ Stack
 
-- GitHub : [@chekibjomni-design](https://github.com/chekibjomni-design)
+```
+Sage X3  ·  SQL Server  ·  ODBC  ·  Power Query  ·  Power BI
+Python  ·  FastAPI  ·  Node.js  ·  TypeScript  ·  React  ·  Next.js
+MCP  ·  Agent Skills  ·  WSL  ·  Docker
+```
+
+### 🎯 Domaines
+
+Comptabilité générale · Contrôle de gestion · Rapprochement bancaire · Coût de revient · Statistiques de ventes · Fiscalité tunisienne
 
 ---
 
-*Enthousiaste de la tech — toujours en train d'automatiser quelque chose.*
+*Toujours en train d'automatiser quelque chose.*
