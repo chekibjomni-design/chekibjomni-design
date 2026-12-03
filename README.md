@@ -30,11 +30,10 @@ Outils construits en vibe coding et utilisés au quotidien en entreprise (code p
 
 | | Réalisation | Ce que ça fait |
 |---|---|---|
-| 💬 | **Agent IA WhatsApp de reporting** | Un utilisateur autorisé demande un chiffre de vente ou un état sur WhatsApp ; l'agent interroge les applications internes et répond dans la conversation, rapports PDF/Excel à la clé. Accès par numéro et par application, envois automatiques plafonnés. |
-| 📒 | **Grand livre Sage X3 → états financiers** | Extraction automatisée du grand livre vers Power Query / Power BI : balance, bilan, compte de résultat, tableau des flux N / N-1, coût de revient. Mise à jour en un clic à chaque clôture. |
+| 💬 | **Agent IA WhatsApp de reporting** | Un utilisateur autorisé demande un chiffre de vente, un état ou le grand livre d'un compte sur WhatsApp ; l'agent interroge les applications internes et répond dans la conversation, avec les documents en PDF/Excel (dont le grand livre en PDF). Accès par numéro et par application, envois automatiques plafonnés. |
 | 🏦 | **Rapprochement bancaire multi-banques** | Sept comptes, trois banques : lecture des relevés (Excel, CFONB), appariement automatique avec le grand livre, rapprochement manuel contrôlé (somme nulle), suivi des suspens, export de l'état de rapprochement. |
 
-La partie générique de ces outils est publiée en open source dans [sage-x3-skills](https://github.com/chekibjomni-design/sage-x3-skills) (rapprochement bancaire, requêtes grand livre, états financiers).
+La partie générique de ces outils est publiée en open source dans [sage-x3-skills](https://github.com/chekibjomni-design/sage-x3-skills) (rapprochement bancaire, requêtes Sage X3).
 
 **Installer les skills dans Claude Code :**
 
