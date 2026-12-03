@@ -24,6 +24,18 @@ Directeur comptable (ex-DAF), je construis en vibe coding des outils qui permett
 | 🔌 | [**sage-x3-connector**](https://github.com/chekibjomni-design/sage-x3-connector) | Module Python ODBC pour Sage X3 (instance nommée, port, WSL2, lecture seule) |
 | 🛰️ | **sage-x3-mcp** *(en préparation)* | Serveur MCP en lecture seule pour interroger Sage X3 depuis un agent IA |
 
+### 🏗️ Réalisations / Built in production
+
+Outils construits en vibe coding et utilisés au quotidien en entreprise (code privé, données internes) :
+
+| | Réalisation | Ce que ça fait |
+|---|---|---|
+| 💬 | **Agent IA WhatsApp de reporting** | Un utilisateur autorisé demande un chiffre de vente ou un état sur WhatsApp ; l'agent interroge les applications internes et répond dans la conversation, rapports PDF/Excel à la clé. Accès par numéro et par application, envois automatiques plafonnés. |
+| 📒 | **Grand livre Sage X3 → états financiers** | Extraction automatisée du grand livre vers Power Query / Power BI : balance, bilan, compte de résultat, tableau des flux N / N-1, coût de revient. Mise à jour en un clic à chaque clôture. |
+| 🏦 | **Rapprochement bancaire multi-banques** | Sept comptes, trois banques : lecture des relevés (Excel, CFONB), appariement automatique avec le grand livre, rapprochement manuel contrôlé (somme nulle), suivi des suspens, export de l'état de rapprochement. |
+
+La partie générique de ces outils est publiée en open source dans [sage-x3-skills](https://github.com/chekibjomni-design/sage-x3-skills) (rapprochement bancaire, requêtes grand livre, états financiers).
+
 **Installer les skills dans Claude Code :**
 
 ```bash
