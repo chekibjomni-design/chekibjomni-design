@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/chekib-jomni"><img src="https://img.shields.io/badge/LinkedIn-Chekib%20Jomni-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <img src="https://img.shields.io/badge/Sage%20X3-expert-0b6fb8?style=for-the-badge" alt="Sage X3">
+  <img src="https://img.shields.io/badge/Sage%20X3-ERP-0b6fb8?style=for-the-badge" alt="Sage X3">
     <img src="https://img.shields.io/badge/Power%20Query-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power Query">
       <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI">
   <img src="https://img.shields.io/badge/Vibe%20coding-Claude%20Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Vibe coding">
